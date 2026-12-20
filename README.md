@@ -253,6 +253,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | [0145-binary-tree-postorder-traversal](https://github.com/bhallusiva/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/bhallusiva/DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/bhallusiva/DSA/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/bhallusiva/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0445-add-two-numbers-ii](https://github.com/bhallusiva/DSA/tree/master/0445-add-two-numbers-ii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/bhallusiva/DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bhallusiva/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -564,6 +565,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/bhallusiva/DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/bhallusiva/DSA/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/bhallusiva/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/bhallusiva/DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Iterator
 |  |
@@ -621,4 +623,5 @@ This is a **living repository**. New problems and patterns are added continuousl
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/bhallusiva/DSA/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/bhallusiva/DSA/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
