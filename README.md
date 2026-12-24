@@ -180,6 +180,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | [0455-assign-cookies](https://github.com/bhallusiva/DSA/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/bhallusiva/DSA/tree/master/0496-next-greater-element-i) |
 | [0692-top-k-frequent-words](https://github.com/bhallusiva/DSA/tree/master/0692-top-k-frequent-words) |
+| [0739-daily-temperatures](https://github.com/bhallusiva/DSA/tree/master/0739-daily-temperatures) |
 | [0860-lemonade-change](https://github.com/bhallusiva/DSA/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/bhallusiva/DSA/tree/master/0881-boats-to-save-people) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/bhallusiva/DSA/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
@@ -258,6 +259,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | [0232-implement-queue-using-stacks](https://github.com/bhallusiva/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0445-add-two-numbers-ii](https://github.com/bhallusiva/DSA/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/bhallusiva/DSA/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/bhallusiva/DSA/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/bhallusiva/DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bhallusiva/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/bhallusiva/DSA/tree/master/2487-remove-nodes-from-linked-list) |
@@ -325,6 +327,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/bhallusiva/DSA/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/bhallusiva/DSA/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/bhallusiva/DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/bhallusiva/DSA/tree/master/2487-remove-nodes-from-linked-list) |
 ## Greedy
