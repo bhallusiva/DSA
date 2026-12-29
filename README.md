@@ -268,6 +268,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | ------- |
 | [0079-word-search](https://github.com/bhallusiva/DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/bhallusiva/DSA/tree/master/0131-palindrome-partitioning) |
+| [0171-excel-sheet-column-number](https://github.com/bhallusiva/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0451-sort-characters-by-frequency](https://github.com/bhallusiva/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/bhallusiva/DSA/tree/master/0692-top-k-frequent-words) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/bhallusiva/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -317,6 +318,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | [0050-powx-n](https://github.com/bhallusiva/DSA/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/bhallusiva/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/bhallusiva/DSA/tree/master/0070-climbing-stairs) |
+| [0171-excel-sheet-column-number](https://github.com/bhallusiva/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0445-add-two-numbers-ii](https://github.com/bhallusiva/DSA/tree/master/0445-add-two-numbers-ii) |
 | [0836-rectangle-overlap](https://github.com/bhallusiva/DSA/tree/master/0836-rectangle-overlap) |
 | [3099-harshad-number](https://github.com/bhallusiva/DSA/tree/master/3099-harshad-number) |
