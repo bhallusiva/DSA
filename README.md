@@ -171,6 +171,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | [0078-subsets](https://github.com/bhallusiva/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/bhallusiva/DSA/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/bhallusiva/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/bhallusiva/DSA/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/bhallusiva/DSA/tree/master/0090-subsets-ii) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/bhallusiva/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhallusiva/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -255,6 +256,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/bhallusiva/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/bhallusiva/DSA/tree/master/0085-maximal-rectangle) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/bhallusiva/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/bhallusiva/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bhallusiva/DSA/tree/master/0145-binary-tree-postorder-traversal) |
@@ -335,6 +337,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/bhallusiva/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/bhallusiva/DSA/tree/master/0085-maximal-rectangle) |
 | [0496-next-greater-element-i](https://github.com/bhallusiva/DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/bhallusiva/DSA/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/bhallusiva/DSA/tree/master/1019-next-greater-node-in-linked-list) |
@@ -382,6 +385,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | [0045-jump-game-ii](https://github.com/bhallusiva/DSA/tree/master/0045-jump-game-ii) |
 | [0062-unique-paths](https://github.com/bhallusiva/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/bhallusiva/DSA/tree/master/0070-climbing-stairs) |
+| [0085-maximal-rectangle](https://github.com/bhallusiva/DSA/tree/master/0085-maximal-rectangle) |
 | [0131-palindrome-partitioning](https://github.com/bhallusiva/DSA/tree/master/0131-palindrome-partitioning) |
 | [0435-non-overlapping-intervals](https://github.com/bhallusiva/DSA/tree/master/0435-non-overlapping-intervals) |
 ## Memoization
@@ -407,6 +411,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | ------- |
 | [0037-sudoku-solver](https://github.com/bhallusiva/DSA/tree/master/0037-sudoku-solver) |
 | [0079-word-search](https://github.com/bhallusiva/DSA/tree/master/0079-word-search) |
+| [0085-maximal-rectangle](https://github.com/bhallusiva/DSA/tree/master/0085-maximal-rectangle) |
 ## Dancing Links
 |  |
 | ------- |
