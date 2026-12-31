@@ -263,6 +263,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | [0173-binary-search-tree-iterator](https://github.com/bhallusiva/DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/bhallusiva/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/bhallusiva/DSA/tree/master/0232-implement-queue-using-stacks) |
+| [0402-remove-k-digits](https://github.com/bhallusiva/DSA/tree/master/0402-remove-k-digits) |
 | [0445-add-two-numbers-ii](https://github.com/bhallusiva/DSA/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/bhallusiva/DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/bhallusiva/DSA/tree/master/0739-daily-temperatures) |
@@ -275,6 +276,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | [0079-word-search](https://github.com/bhallusiva/DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/bhallusiva/DSA/tree/master/0131-palindrome-partitioning) |
 | [0171-excel-sheet-column-number](https://github.com/bhallusiva/DSA/tree/master/0171-excel-sheet-column-number) |
+| [0402-remove-k-digits](https://github.com/bhallusiva/DSA/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/bhallusiva/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/bhallusiva/DSA/tree/master/0692-top-k-frequent-words) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bhallusiva/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -338,6 +340,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/bhallusiva/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/bhallusiva/DSA/tree/master/0085-maximal-rectangle) |
+| [0402-remove-k-digits](https://github.com/bhallusiva/DSA/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/bhallusiva/DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/bhallusiva/DSA/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/bhallusiva/DSA/tree/master/1019-next-greater-node-in-linked-list) |
@@ -346,6 +349,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/bhallusiva/DSA/tree/master/0045-jump-game-ii) |
+| [0402-remove-k-digits](https://github.com/bhallusiva/DSA/tree/master/0402-remove-k-digits) |
 | [0435-non-overlapping-intervals](https://github.com/bhallusiva/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/bhallusiva/DSA/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/bhallusiva/DSA/tree/master/0860-lemonade-change) |
