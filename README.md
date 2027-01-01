@@ -267,6 +267,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | [0445-add-two-numbers-ii](https://github.com/bhallusiva/DSA/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/bhallusiva/DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/bhallusiva/DSA/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/bhallusiva/DSA/tree/master/0901-online-stock-span) |
 | [1019-next-greater-node-in-linked-list](https://github.com/bhallusiva/DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bhallusiva/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/bhallusiva/DSA/tree/master/2487-remove-nodes-from-linked-list) |
@@ -343,6 +344,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | [0402-remove-k-digits](https://github.com/bhallusiva/DSA/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/bhallusiva/DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/bhallusiva/DSA/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/bhallusiva/DSA/tree/master/0901-online-stock-span) |
 | [1019-next-greater-node-in-linked-list](https://github.com/bhallusiva/DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/bhallusiva/DSA/tree/master/2487-remove-nodes-from-linked-list) |
 ## Greedy
@@ -592,6 +594,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | [0225-implement-stack-using-queues](https://github.com/bhallusiva/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/bhallusiva/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/bhallusiva/DSA/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0901-online-stock-span](https://github.com/bhallusiva/DSA/tree/master/0901-online-stock-span) |
 ## Iterator
 |  |
 | ------- |
@@ -644,6 +647,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/bhallusiva/DSA/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0901-online-stock-span](https://github.com/bhallusiva/DSA/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
 | ------- |
