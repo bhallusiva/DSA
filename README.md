@@ -245,6 +245,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/bhallusiva/DSA/tree/master/1929-concatenation-of-array) |
+| [2390-removing-stars-from-a-string](https://github.com/bhallusiva/DSA/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/bhallusiva/DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/bhallusiva/DSA/tree/master/3498-reverse-degree-of-a-string) |
 ## Sliding Window
@@ -272,6 +273,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | [0901-online-stock-span](https://github.com/bhallusiva/DSA/tree/master/0901-online-stock-span) |
 | [1019-next-greater-node-in-linked-list](https://github.com/bhallusiva/DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bhallusiva/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2390-removing-stars-from-a-string](https://github.com/bhallusiva/DSA/tree/master/2390-removing-stars-from-a-string) |
 | [2487-remove-nodes-from-linked-list](https://github.com/bhallusiva/DSA/tree/master/2487-remove-nodes-from-linked-list) |
 ## String
 |  |
@@ -283,6 +285,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 | [0451-sort-characters-by-frequency](https://github.com/bhallusiva/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/bhallusiva/DSA/tree/master/0692-top-k-frequent-words) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bhallusiva/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2390-removing-stars-from-a-string](https://github.com/bhallusiva/DSA/tree/master/2390-removing-stars-from-a-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/bhallusiva/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/bhallusiva/DSA/tree/master/3498-reverse-degree-of-a-string) |
 ## Recursion
