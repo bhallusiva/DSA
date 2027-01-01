@@ -402,6 +402,7 @@ This is a **living repository**. New problems and patterns are added continuousl
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/bhallusiva/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/bhallusiva/DSA/tree/master/0278-first-bad-version) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/bhallusiva/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Combinatorics
 |  |
@@ -657,4 +658,8 @@ This is a **living repository**. New problems and patterns are added continuousl
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/bhallusiva/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/bhallusiva/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
